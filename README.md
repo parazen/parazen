@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hello, I'm Paulo Aragão! 
 
-<!--
-**parazen/parazen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Technology Student | Python Developer | Network & Automation Enthusiast**
 
-Here are some ideas to get you started:
+📍 Based in Caucaia, Ceará, Brazil  
+📧 Email: azevedopaulo1847@gmail.com  
+📞 Phone: +55 (85) 9 9950-9703  
+🔗 [LinkedIn](https://www.linkedin.com/in/parazen/) | [GitHub](https://github.com/parazen)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+I'm a **Computer Networks Technology student at Federal University of Ceará (UFC)** with a passion for solving problems through code. My journey intersects **networking, automation, and backend development**, with a particular interest in creating efficient systems for commercial automation and retail environments.
+
+**What drives me:**
+- 🎯 Building practical solutions that make a difference
+- 🔧 Automating repetitive tasks to improve efficiency  
+- 📚 Continuous learning and skill development
+- 🤝 Collaborating on meaningful projects
+
+**Current Focus:** Python Backend Development • Commercial Systems Automation • Point of Sale (PDV) Systems
+
+---
+
+## 🛠️ Technical Skills
+
+### **Programming & Scripting**
+```python
+# My primary languages and tools
+Python • Java • JavaScript • Dart • Shell Script
